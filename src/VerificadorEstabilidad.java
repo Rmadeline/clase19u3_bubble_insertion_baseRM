@@ -3,7 +3,7 @@ import java.util.Arrays;
 public class VerificadorEstabilidad {
 
     // TODO 4: Ordenar copia de "original" por nota ascendente usando Insertion Sort ESTABLE.
-    // Usa condicion estricta (datos[j].getNota() > clave.getNota()) para conservar orden en empates.
+    // Usa condicion estricta (datos[j].getNota() > clave.getNota()) para conservar orden en empates como debe de ser.
     public RegistroNota[] ordenarPorNotaEstable(RegistroNota[] original) {
         RegistroNota[] datos = Arrays.copyOf(original, original.length);
 
